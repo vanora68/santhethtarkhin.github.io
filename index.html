@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>San Thet Htar Khin · Portfolio</title>
+
+  <!--fonts from Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Quicksand:wght@400;500;600&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- floating cute background sparkles -->
+  <div class="sparkles">
+    <span>✿</span><span>✦</span><span>♡</span><span>✿</span><span>✦</span>
+    <span>♡</span><span>✿</span><span>✦</span><span>♡</span><span>✿</span>
+  </div>
+
+  <!-- ===== NAV BAR ===== -->
+  <nav class="navbar">
+    <div class="logo">
+      <span class="logo-flower">✿</span>
+      <span class="logo-text">va_nora</span>
+    </div>
+    <ul class="menu">
+      <li><a href="#" data-section="home" class="active">Home</a></li>
+      <li><a href="#" data-section="profile">Profile</a></li>
+      <li><a href="#" data-section="education">Education</a></li>
+      <li><a href="#" data-section="skills">Skills</a></li>
+      <li><a href="#" data-section="contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===== MAIN CONTENT (one section visible at a time) ===== -->
+  <main id="content">
+
+    <!-- ========== HOME / ABOUT ME ========== -->
+    <section id="home" class="section active-section">
+      <div class="home-wrap">
+
+        <!-- left: photo with cute blob -->
+        <div class="photo-side">
+          <div class="blob"></div>
+          <div class="photo-frame">
+            <img src="profile.png" alt="San Thet Htar Khin" />
+          </div>
+          <div class="sticker sticker-1">♡ hi !</div>
+          <div class="sticker sticker-2">✿</div>
+        </div>
+
+        <!-- right: intro text -->
+        <div class="intro-side">
+          <p class="hello">— hello, i'm</p>
+          <h1 class="big-name">San Thet<br/>Htar Khin</h1>
+          <div class="role-ribbon">Software Developer</div>
+
+          <p class="tagline">
+            A passionate and dedicated software developer with a strong interest
+            in modern IT fields. Eager to apply technical skills and
+            problem-solving abilities to build efficient, user-friendly
+            solutions while continuously improving professional knowledge and
+            contributing to impactful projects.
+          </p>
+
+          <ul class="contact-mini">
+            <li><span>✉</span> santhethtarkhin6429@gmail.com</li>
+            <li><span>☏</span> +95 9 796 283 073</li>
+            <li><span>⌂</span> No.(555), Sepin Road, South Dagon</li>
+          </ul>
+
+          <!-- download CV button + CV preview toggle -->
+          <button id="cvBtn" class="cv-btn">
+            <span>♡</span> Download my CV
+          </button>
+        </div>
+      </div>
+
+      <!-- CV preview (revealed under home when button clicked) -->
+      <div id="cvPreview" class="cv-preview hidden">
+        <div class="cv-bar">
+          <p>my little resume <span>✿</span></p>
+          <a href="cv.png" download="San_Thet_Htar_Khin_CV.png" class="cv-download">↓ save image</a>
+        </div>
+        <img src="images/cv.png" alt="CV of San Thet Htar Khin" />
+      </div>
+    </section>
+
+
+    <!-- ========== PROFILE ========== -->
+    <section id="profile" class="section">
+      <div class="title-cluster">
+        <p class="kicker">— why choose —</p>
+        <h2 class="script-title">San Thet Htar Khin</h2>
+        <p class="sub">Passionate About Building Practical Software Solutions</p>
+        <p class="lead">
+          A dedicated HNC Computing student with strong enthusiasm for software
+          development, problem solving, and continuous learning. Committed to
+          developing reliable applications and growing as an IT professional.
+        </p>
+      </div>
+
+      <!-- non-rectangular cards: leaf / circle / diamond shapes -->
+      <div class="profile-grid">
+
+        <div class="p-card leaf">
+          <div class="p-icon">✿</div>
+          <h3>Strong Learning Attitude</h3>
+          <p>
+            Passionate about learning new technologies and continuously
+            improving software development, database management, and technical
+            skills through academic studies and self-learning.
+          </p>
+        </div>
+
+        <div class="p-card circle">
+          <div class="p-icon">♡</div>
+          <h3>Academic Project Experience</h3>
+          <p>
+            Completed academic software projects including Smart Classroom
+            Energy Saving System, Student Management System, Hospital
+            Appointment Management System, and Smart Car Rental System.
+          </p>
+        </div>
+
+        <div class="p-card diamond">
+          <div class="p-icon">✦</div>
+          <h3>Problem Solving Skills</h3>
+          <p>
+            Able to analyse user requirements, design practical solutions, and
+            apply Software Development Life Cycle (SDLC) concepts to create
+            efficient and reliable systems.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ========== EDUCATION ========== -->
+    <section id="education" class="section">
+      <div class="title-cluster">
+        <p class="kicker">— my journey —</p>
+        <h2 class="script-title">Education</h2>
+      </div>
+
+      <!-- timeline shaped like a winding pink string -->
+      <div class="timeline">
+        <div class="tl-line"></div>
+
+        <div class="tl-item left">
+          <div class="tl-dot">✿</div>
+          <div class="tl-card">
+            <h3>Info Myanmar University</h3>
+            <p class="muted">HNC in Computing</p>
+            <span class="year">Present</span>
+            <p>
+              Currently studying Higher National Certificate (HNC) in Computing,
+              focusing on software development, programming, database systems,
+              networking, and system analysis.
+            </p>
+          </div>
+        </div>
+
+        <div class="tl-item right">
+          <div class="tl-dot">♡</div>
+          <div class="tl-card">
+            <h3>Info Myanmar Vocational School</h3>
+            <p class="muted">Pearson BTEC Level 3 – UK</p>
+            <span class="year">2025 – 2026</span>
+            <p>
+              Successfully completed Pearson BTEC Level 3 in Information
+              Technology with Distinction, gaining knowledge in software
+              development, networking, database management, and IT project
+              management.
+            </p>
+          </div>
+        </div>
+
+        <div class="tl-item left">
+          <div class="tl-dot">✦</div>
+          <div class="tl-card">
+            <h3>High School</h3>
+            <p class="muted">Completed</p>
+            <span class="year">Graduated</span>
+            <p>
+              Successfully completed basic education before pursuing higher
+              studies in Information Technology.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+        <!-- ========== SKILLS ========== -->
+    <section id="skills" class="section">
+      <div class="title-cluster">
+        <p class="kicker">— what i can do —</p>
+        <h2 class="script-title">Core Skills</h2>
+      </div>
+
+      <!-- bento-style mixed shapes for variety -->
+      <div class="skills-bento">
+
+        <div class="s-tile big">
+          <span class="s-emoji">✦</span>
+          <h3>Web Development</h3>
+          <p>
+            Knowledge of HTML, CSS, and JavaScript for developing responsive
+            and user-friendly websites.
+          </p>
+        </div>
+
+        <div class="s-tile round">
+          <span class="s-emoji">♡</span>
+          <h3>Programming</h3>
+          <p>
+            Good understanding of Java programming and object-oriented
+            programming (OOP) concepts.
+          </p>
+        </div>
+
+        <div class="s-tile tall">
+          <span class="s-emoji">✿</span>
+          <h3>SDLC Knowledge</h3>
+          <p>
+            Familiar with the Software Development Life Cycle including
+            planning, requirement analysis, design, implementation, testing,
+            deployment, and maintenance.
+          </p>
+        </div>
+
+        <div class="s-tile">
+          <span class="s-emoji">✧</span>
+          <h3>Problem Solving</h3>
+          <p>
+            Able to analyse software requirements, identify issues, and develop
+            practical and effective solutions.
+          </p>
+        </div>
+
+        <div class="s-tile round">
+          <span class="s-emoji">❀</span>
+          <h3>Team Leadership</h3>
+          <p>
+            Experienced in collaborating with team members, coordinating tasks,
+            and contributing to successful academic projects.
+          </p>
+        </div>
+
+        <div class="s-tile">
+          <span class="s-emoji">✦</span>
+          <h3>Communication</h3>
+          <p>
+            Good communication and teamwork skills developed through academic
+            group projects and presentations.
+          </p>
+        </div>
+
+        <!-- languages as little pill cards -->
+        <div class="s-tile lang big">
+          <h3>Languages</h3>
+
+          <div class="lang-row">
+            <div class="lang-pill">
+              <strong>English</strong>
+              <span>Intermediate</span>
+            </div>
+
+            <div class="lang-pill">
+              <strong>Myanmar</strong>
+              <span>Native</span>
+            </div>
+
+            <div class="lang-pill">
+              <strong>Thai</strong>
+              <span>Basic</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ========== CONTACT ========== -->
+    <section id="contact" class="section">
+      <div class="title-cluster">
+        <p class="kicker">— say hi —</p>
+        <h2 class="script-title">Get In Touch</h2>
+
+        <p class="lead">
+          Interested in internship opportunities, software development
+          projects, and entry-level IT positions where technical knowledge,
+          creativity, and problem-solving skills can continue to grow.
+        </p>
+      </div>
+
+      <div class="contact-cluster">
+
+        <!-- email petal -->
+        <a href="mailto:santhethtarkhin6429@gmail.com" class="c-petal email">
+          <div class="c-ic">✉</div>
+          <p class="c-label">Email</p>
+          <p class="c-val">santhethtarkhin6429@gmail.com</p>
+        </a>
+
+        <!-- phone petal -->
+        <a href="tel:+959796283073" class="c-petal phone">
+          <div class="c-ic">☏</div>
+          <p class="c-label">Phone</p>
+          <p class="c-val">+95 9 796 283 073</p>
+        </a>
+
+        <!-- location petal -->
+        <div class="c-petal loc">
+          <div class="c-ic">⌂</div>
+          <p class="c-label">Location</p>
+          <p class="c-val">
+            No.(555), Sepin Road,<br/>
+            South Dagon, Yangon
+          </p>
+        </div>
+
+        <!-- linkedin petal -->
+        <a href="https://www.linkedin.com" target="_blank" rel="noopener" class="c-petal linkedin">
+          <div class="c-ic">in</div>
+          <p class="c-label">LinkedIn</p>
+          <p class="c-val">Connect with me →</p>
+        </a>
+
+      </div>
+
+      <p class="footer-note">
+        © 2026 San Thet Htar Khin | Software Developer Portfolio
+      </p>
+
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
